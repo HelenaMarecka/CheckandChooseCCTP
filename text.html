@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>test</title>
+	<style type="text/css">
+		/* Hide the actual checkbox */
+.toggle-input {
+  display: none;
+}
+
+/* Hide the second image by default */
+.image-two {
+  display: none;
+}
+
+/* When the checkbox is checked, swap visibility */
+.toggle-input:checked ~ label .image-one {
+  display: none;
+}
+
+.toggle-input:checked ~ label .image-two {
+  display: block;
+}
+
+	</style>
+</head>
+<body>
+	<div class="image-container">
+  <input type="checkbox" id="image-toggle" class="toggle-input">
+  <label for="image-toggle">
+    <img src="images/logo.png" class="image-one" alt="Initial Image">
+    <img src="images/bin.png" class="image-two" alt="Clicked Image">
+  </label>
+</div>
+
+
+</body>
+</html>

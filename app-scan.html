@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	<!-- Main Stylesheet -->
+	<link rel="stylesheet" type="text/css" href="stylesheet.css">
+
+</head>
+<body>
+
+	<!-- Let's make a warning in case user will use desktop. -->
+	<!-- This in controlled via CSS Media Queries: https://www.w3schools.com/css/css3_mediaqueries_ex.asp -->
+	<div class="warning">
+		<p>Experience has been carefully designed and optimized for mobile devices. To give you the best possible experience, we recommend accessing the site from your phone.</p>
+		<p>Thank you for being part of our journey!</p>
+	</div>
+	<div class="bodyWrap">
+	<header>
+		<div class="wrapper cameraPage">
+  		<h2 id="count">5</h2>
+		</div>
+	</header>
+	<main>
+		<div class="cameraWrapper">
+			<img class="camera" src="images/scan.png">
+		</div>
+	</main>
+	<footer>
+		<div class="btnWrapper">
+			<a class="footerBtn" href="app-main-page.html"><p class="footerBtnTextOne">History</p></a>
+			<a class="footerBtn middleBtn" href="app-scan.html"><p class="footerBtnTextTwo">Scan</p></a>
+			<a class="footerBtn" href="app-fav.html"><p class="footerBtnTextThree">Favourites</p></a>
+		</div>
+	</footer>
+</div>
+</body>
+	<!-- JavaScript -->
+	<script type="text/javascript" src="script.js"></script>
+
+	<!-- Simple JavaScript Redirect: https://www.w3schools.com/howto/howto_js_redirect_webpage.asp -->
+	<!-- JS time delay: https://www.w3schools.com/JSREF/met_win_settimeout.asp -->
+	<script>
+		window.setTimeout(function(){
+        	window.location.href = "product.html";
+    	}, 5000);
+	</script>
+</html>

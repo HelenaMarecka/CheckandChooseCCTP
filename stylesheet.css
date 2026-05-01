@@ -1,0 +1,377 @@
+/**
+ * Project: Using digital design to adres the problem of animal testing and harmful ingredients in the cosmetics.
+ * File Info: CSS for app pages.
+ * Student ID: 23032226
+ **/
+
+/*Global Elements */
+html, body {
+	height: 100%;
+	margin:0;
+}
+p, h1, h2{
+	font-family: Verdana, sans-serif;
+}
+h2{
+	color: #004880;
+}
+p{
+	font-size: 16px;
+}
+
+/*Content Box */
+/* Media Query based on examples from https://www.w3schools.com/css/css3_mediaqueries_ex.asp */
+.content{
+	width:100%;
+	margin: 100px auto 0 auto;
+	background: #D0EBFF;
+	@media (min-width: 1200px) {
+	display:none;
+	}
+}
+.content > h1{
+	color: #004880;
+	margin: 10px;
+	padding:10px;
+	font-size: 20px;
+}
+
+/* Desktop Warning */
+.warning{
+	width:100%;
+	text-align: center;
+	margin:100px 0 0 0;
+	@media (max-width: 1200px) {
+	display:none;
+	}
+}
+.warning > p{
+	font-family: Arial, sans-serif;
+	font-size: 17px;
+	margin: 20px 0;
+}
+
+/**
+ * Fixed header & footer based on exaple from: https://www.w3schools.com/howto/howto_css_fixed_footer.asp
+ **/
+header{
+	background: #004880;
+	width:100%;
+	height:100px;
+	margin: 0;
+	position: fixed;
+  left: 0;
+  top: 0;
+  @media (min-width: 1200px) {
+	display:none;
+	}
+
+}
+footer {
+	background: #004880;
+	height:100px;
+  margin: 0;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width:100%;
+  @media (min-width: 1200px) {
+	display:none;
+	}
+}
+
+/**
+ *  Header - Search bar, based on example from: https://www.w3schools.com/HOWTO/howto_css_searchbar.asp
+ **/
+.wrapper {
+  width: 100%;
+  max-width: 500px;
+  margin: 25px auto 0 auto;
+}
+.label {
+  font-size: .625rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: +1.3px;
+  margin-bottom: 1rem;
+}
+.searchBar {
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+#searchQueryInput {
+  width: 80%;
+  height: 2.8rem;
+  background:#D0EBFF;
+  outline: none;
+  border: none;
+  border-radius: 1.625rem;
+  padding: 0 3.5rem 0 1.5rem;
+  font-size: 1rem;
+}
+#searchQuerySubmit {
+  width: 3.5rem;
+  height: 2.8rem;
+  margin-left: -3.5rem;
+  background: none;
+  border: none;
+  outline: none;
+}
+#searchQuerySubmit:hover {
+  cursor: pointer;
+}
+.trashIcon{
+	width:30px;
+	margin-left: 20px;
+	color: #D0EBFF;
+}
+/*Product List*/
+.product{
+	width:100%;
+	height: 200px;
+	margin:0;
+	padding: 20px 0;
+	overflow: hidden;
+}
+.product-image, .product-info, .product-icons{
+	float: left;
+	margin: 0;
+	padding: 0;
+	width:33%;
+	overflow: hidden;
+}
+.product-image{
+	text-align: center;
+}
+.product-image > img{
+	width: 75px;
+	margin: 0 auto;
+	}
+	.favImg{
+		width: 30px;
+	}
+	.product-info{
+
+	}
+	.product-info > p{
+		padding: 0 0 0 10px;
+		color: #3d3d3d;
+		
+	}
+.border-green{border-left: 5px green solid;}
+.border-yellow{border-left: 5px yellow solid;}
+.border-red{border-left: 5px red solid;}
+	/**
+	 * Product Icons Section
+	 * About SVG within HTML pages: https://www.w3schools.com/graphics/svg_intro.asp
+	 **/
+	.product-icons{
+		text-align: center;
+	}
+	.rabbit-img{
+		width:50px;
+		margin: 20px 0 0 0;
+	}
+	.info-img{
+		width:30px;
+		margin: 20px 0 0 0;
+	}
+
+	/**
+	 * Footer
+	 **/
+	.btnWrapper{
+		width:270px;
+		margin: 10px auto;
+		overflow: hidden;
+	}
+
+	.footerBtn{
+		width:60px;
+		height: 60px;
+		overflow: hidden;
+		background: #D0EBFF;
+		border-radius: 100px;
+		display: block;
+		float: left;
+		margin: 0 20px 0 0;
+		color: #004880;
+		text-decoration: none;
+	}
+	.footerBtn:hover{
+		background: #daeff7;
+	}
+	.middleBtn{
+		width:80px;
+		height: 80px;
+	}
+	.footerBtnTextOne{
+		font-size: 12px;
+		margin: 20px 0px 0px 8px;
+	}
+.footerBtnTextTwo{
+		font-size: 16px;
+		margin: 30px 0px 0px 19px;
+		font-weight: bold;
+	}
+	.footerBtnTextThree{
+		font-size: 11px;
+		margin: 20px 0px 0px 2px;
+	}
+
+/**
+ * Create pop-up. Based on example from: https://www.w3schools.com/howto/howto_js_popup.asp
+ **/
+ .popuptext {
+  visibility: hidden;
+  width: 160px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 8px 0;
+
+  position: fixed;
+  left: 48% 
+}
+
+/* Toggle this class - hide and show the popup */
+.show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
+
+/* Add animation (fade in the popup) */
+@-webkit-keyframes fadeIn {
+  from {opacity: 0;} 
+  to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1 ;}
+}
+
+/*Camera Page*/
+.cameraWrapper{
+	width:100%;
+	text-align: center;
+}
+.camera{
+	margin: 100px 0 0 0;
+}
+.cameraPage{
+	text-align: center;
+}
+.cameraPage > h2{
+	color: #D0EBFF;
+}
+
+/*Product Page*/
+.back{
+	width:40px;
+	margin: 20px 0 0 20px;
+}
+.productPage{
+	width:100%;
+	max-width: 400px;
+	text-align: center;
+	margin: 0 auto;
+	overflow: hidden;
+	padding-bottom: 100px;
+}
+.productText{
+	font-size: 12px;
+	color: #004880;
+}
+.productPhoto{
+	width: 100%;
+	text-align: center;
+}
+.productPhoto >img{
+	width: 50px;
+}
+.productScore{
+	width: 100%;
+	background: yellow;
+	padding: 10px 0;
+	border-radius: 25px;
+}
+
+.productPageInfo > p{
+	color: #004880;
+}
+.boldText{
+	font-weight: bold;
+}
+.warningText{
+	background: #004880;
+	border-radius: 25px;
+	overflow: hidden;
+}
+	.rabbit-img-product{
+		width:50px;
+		margin: 10px 0 20px 0;
+	}
+.warningText > p{
+	margin:20px;
+	color: #fff;
+	line-height: 25px;
+}
+.benefits{
+	border:3px #004880 solid;
+	border-radius: 25px;
+	margin: 50px 0;
+}
+.benefits > h2{
+	color:#004880;
+	margin:20px;
+}
+.benefits > p{
+	color: #004880;
+	margin:20px;
+}
+.checked {
+  color: orange;
+}
+.review{
+	/*border:3px #004880 solid;*/
+	border-radius: 25px;
+	margin: 50px;
+	background: #FEF9EF;
+	padding: 20px 0;
+	overflow: hidden;
+}
+.review > p{
+	color: #004880;
+	margin:20px;
+}
+
+/**
+ * Fav icon change based on example from: https://stackoverflow.com/questions/78269022/how-do-i-make-an-image-change-when-i-click-it-while-only-using-html#:~:text=I%20think%20you%20might%20be%20able%20to,:has%20%2Dselector%20makes%20it%20easier%20to%20under
+ **/
+
+.product-icons > label{
+	cursor: pointer;
+}
+/* Hide the checkbox */
+.toggle-input {
+  display: none;
+}
+
+/* Hide the second image by default */
+.image-two {
+  display: none;
+}
+
+/* When the checkbox is checked, swap visibility */
+.toggle-input:checked ~ label .image-one {
+  display: none;
+}
+
+.toggle-input:checked ~ label .image-two {
+  display: inline;
+}

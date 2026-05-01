@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!--
+ * Project: Using digital design to adres the problem of animal testing and harmful ingredients in the cosmetics.
+ * File Info: APP loading page
+ * Student ID: 23032226
+-->
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+    body{
+      padding: 1em;
+      background: #004880;
+      color: #777;
+      text-align: center;
+      font-family: "Gill sans", sans-serif;
+      width: 80%;
+      margin: 0 auto;
+    }
+    h1{
+      margin: 1em 0;
+      border-bottom: 1px dashed;
+      padding-bottom: 1em;
+      font-weight: lighter;
+    }
+    p{
+      font-style: italic;
+    }
+
+    /*Loading Icon */
+    .loader{
+      margin: 0 0 2em;
+      height: 100px;
+      width: 20%;
+      text-align: center;
+      padding: 1em;
+      margin: 0 auto 1em;
+      display: inline-block;
+      vertical-align: top;
+    }
+
+    /* Set the color of the icon */
+    svg path, svg rect{
+      fill: #fff;
+    }
+
+/* "Breathing animation copied from: https://codepen.io/dominiceden/pen/WNRxmK */
+    #breathing-button {
+    width: 270px;
+    padding: 20px;
+    margin: 50px auto;
+
+    -webkit-animation: breathing 7s ease-out infinite normal;
+    animation: breathing 7s ease-out infinite normal;
+
+    -webkit-font-smoothing: antialiased;
+    border-radius: 3px;
+    text-align: center;    
+    }
+
+    @-webkit-keyframes breathing {
+    0% {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+    }
+
+    25% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    }
+
+    60% {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+    }
+
+    100% {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+    }
+    }
+
+    @keyframes breathing {
+    0% {
+    -webkit-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    transform: scale(0.9);
+    }
+
+    25% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+    }
+
+    60% {
+    -webkit-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    transform: scale(0.9);
+    }
+
+    100% {
+    -webkit-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    transform: scale(0.9);
+    }
+    }
+	</style>
+</head>
+	<body>
+		<!-- Using HTML5 semantic for best user experience.-->
+		<header>
+			<img id="breathing-button" src="images/logo.png">
+		</header>
+		<main>
+
+			<!-- Loading animation source code: https://codepen.io/aurer/pen/ZEJxpO -->
+			<!-- This code will create SVG image and we will use "animateTransform" to make it spin. -->
+			<!-- More about SVG animation can be found here: https://www.w3schools.com/graphics/svg_animation.asp -->
+			<div class="loader loader--style3" title="2">
+			  <svg version="1.1" id="loader-1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+			     width="40px" height="40px" viewBox="0 0 50 50" style="enable-background:new 0 0 50 50;" xml:space="preserve">
+			  <path fill="#000" d="M43.935,25.145c0-10.318-8.364-18.683-18.683-18.683c-10.318,0-18.683,8.365-18.683,18.683h4.068c0-8.071,6.543-14.615,14.615-14.615c8.072,0,14.615,6.543,14.615,14.615H43.935z">
+			    <animateTransform attributeType="xml"
+			      attributeName="transform"
+			      type="rotate"
+			      from="0 25 25"
+			      to="360 25 25"
+			      dur="0.6s"
+			      repeatCount="indefinite"/>
+			    </path>
+			  </svg>
+			</div>
+		</main>
+
+		<footer>
+			<p>By Helena Marecka | Student ID 23032226</p>
+		</footer>
+	</body>
+
+	<!-- Simple JavaScript Redirect: https://www.w3schools.com/howto/howto_js_redirect_webpage.asp -->
+	<!-- JS time delay: https://www.w3schools.com/JSREF/met_win_settimeout.asp -->
+	<script>
+		window.setTimeout(function(){
+        	window.location.href = "app-main-page.html";
+    	}, 5000);
+	</script>
+</html>

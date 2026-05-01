@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	<!-- Main Stylesheet -->
+	<link rel="stylesheet" type="text/css" href="stylesheet.css">
+
+</head>
+<body>
+	<!--Favourite pop-up.-->
+	<span class="popuptext" id="myPopup"><p>Removed from favourites!</p></span>
+
+	<!-- Let's make a warning in case user will use desktop. -->
+	<!-- This in controlled via CSS Media Queries: https://www.w3schools.com/css/css3_mediaqueries_ex.asp -->
+	<div class="warning">
+		<p>Experience has been carefully designed and optimized for mobile devices. To give you the best possible experience, we recommend accessing the site from your phone.</p>
+		<p>Thank you for being part of our journey!</p>
+	</div>
+
+	<div></div>
+	<div class="bodyWrap">
+	<header>
+
+		<!-- Search bar based on example from https://www.w3schools.com/HOWTO/howto_css_searchbar.asp -->
+		<div class="wrapper">
+		  <div class="searchBar">
+		    <input id="searchQueryInput" type="text" name="searchQueryInput" placeholder="Search" value="" />
+		    <button id="searchQuerySubmit" type="submit" name="searchQuerySubmit">
+		      <svg style="width:24px;height:24px" viewBox="0 0 24 24"><path fill="#666666" d="M9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.44,13.73L14.71,14H15.5L20.5,19L19,20.5L14,15.5V14.71L13.73,14.44C12.59,15.41 11.11,16 9.5,16A6.5,6.5 0 0,1 3,9.5A6.5,6.5 0 0,1 9.5,3M9.5,5C7,5 5,7 5,9.5C5,12 7,14 9.5,14C12,14 14,12 14,9.5C14,7 12,5 9.5,5Z" />
+		      </svg>
+		    </button>
+		  </div>
+	</div>
+		
+	</header>
+	<main>
+		<div class="content">
+			<h1>Favourites</h1>
+
+			<div class="product" style="background:#CBD5D9;">
+				<div class="product-image">
+					<img src="images/product_03.png">
+				</div>
+				<div class="product-info">
+					<h2>DermaPure Gel Cleanser</h2>
+					<p class="border-green">97/100 <br />Around £15-24 <br />3 weeks ago</p>
+				</div>
+				<div class="product-icons">
+					<input onclick="favFuntion()" type="checkbox" id="image-toggle" class="toggle-input">
+					<label style="cursor: pointer;" for="image-toggle">
+						<img src="images/fav_2.png" class="image-one favImg" alt="Initial Image">
+						<img src="images/fav_1.png" class="image-two favImg" alt="Clicked Image">
+					</label>
+					<br />
+					<img class="rabbit-img" title="Cruelty-Free" src="images/rabbit.png">
+					<br />
+					<img  class="info-img" src="images/info.png"/>
+				</div>
+			</div>
+
+			<div class="product" style="background:#FEF9EF;" >
+				<div class="product-image">
+					<img src="images/product_06.png">
+				</div>
+				<div class="product-info">
+					<h2>UOD Fresh Start</h2>
+					<p class="border-green">70/100 <br />Around £3-5 <br />2 Months ago</p>
+				</div>
+				<div class="product-icons">
+					<a class="popup" onclick="favFuntion()" href="#">
+						<img class="favImg" src="images/fav_2.png" />
+					</a>
+					<br />
+					<img class="rabbit-img" title="Cruelty-Free" src="images/rabbit.png">
+					<br />
+					<img  class="info-img" src="images/info.png"/>
+				</div>
+			</div>
+		</div>
+	</main>
+	<footer>
+		<div class="btnWrapper">
+			<a class="footerBtn" href="app-main-page.html"><p class="footerBtnTextOne">History</p></a>
+			<a class="footerBtn middleBtn" href="app-scan.html"><p class="footerBtnTextTwo">Scan</p></a>
+			<a class="footerBtn" href="app-fav.html"><p class="footerBtnTextThree">Favourites</p></a>
+		</div>
+	</footer>
+</div>
+</body>
+
+<!-- JavaScript -->
+<script type="text/javascript" src="script.js"></script>
+</html>

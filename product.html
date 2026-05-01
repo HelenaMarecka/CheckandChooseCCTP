@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	<!-- Main Stylesheet -->
+	<link rel="stylesheet" type="text/css" href="stylesheet.css">
+
+	<!-- Font Awesome Icon Library -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+	<!--Favourite pop-up.-->
+	<span class="popuptext" id="myPopup"><p>Added to favourites!</p></span>
+
+	<!-- Let's make a warning in case user will use desktop. -->
+	<!-- This in controlled via CSS Media Queries: https://www.w3schools.com/css/css3_mediaqueries_ex.asp -->
+	<div class="warning">
+		<p>Experience has been carefully designed and optimized for mobile devices. To give you the best possible experience, we recommend accessing the site from your phone.</p>
+		<p>Thank you for being part of our journey!</p>
+	</div>
+
+	<div></div>
+	<div class="bodyWrap">
+	<header>
+		<a href="app-main-page.html">
+		 <img class="back" src="images/arrow-left.svg">
+		 </a>
+
+		
+	</header>
+	<main>
+		<div class="content">
+			<h1>Scanned Product</h1>
+
+			<div class="productPage">
+				<div class="productPhoto">
+					<img src="images/product_00.png">
+				</div>
+				<div class="productScore">44/100</div>
+				<div class="productPageInfo">
+					<p class="boldText">Bloom Labolatories</p>
+					<p>Shower Gel British Rose</p>
+					<p>Around £3-4</p>
+					<img class="rabbit-img-product" title="Cruelty-Free" src="images/rabbit.png">
+				</div>
+				<div class="warningText">
+				<p>People with sensitive skin, eczema, or allergies should be careful, as it may cause irritation, dryness, or breakouts.</p>
+				</div>
+				<p class="productText">Reviewed by Dr.Emily Carter, Dermatologist. <br />Based on research from the British Skin Foundation.</p>
+				<div class="benefits">
+				<h2>Benefits + Ingredients</h2>
+				<p>A gentle shower gel designed to cleanse the skin while keeping it soft and refreshed. Helps hydrate the skin and leaves a light floral scent after use.</p>
+				</div>
+				<div class="review">
+					<!-- Stars code from: https://www.w3schools.com/howto/howto_css_star_rating.asp -->
+					<span class="fa fa-star checked"></span>
+					<span class="fa fa-star checked"></span>
+					<span class="fa fa-star checked"></span>
+					<span class="fa fa-star"></span>
+					<p>Smells lovely and makes my skin feel clean and fresh.</p>
+					<p>- Ariana</p>
+				</div>
+			</div>
+
+
+
+	</main>
+	<footer>
+		<div class="btnWrapper">
+			<a class="footerBtn" href="app-main-page.html"><p class="footerBtnTextOne">History</p></a>
+			<a class="footerBtn middleBtn" href="app-scan.html"><p class="footerBtnTextTwo">Scan</p></a>
+			<a class="footerBtn" href="app-fav.html"><p class="footerBtnTextThree">Favourites</p></a>
+		</div>
+	</footer>
+</div>
+</body>
+
+<!-- JavaScript -->
+<script type="text/javascript" src="script.js"></script>
+</html>
